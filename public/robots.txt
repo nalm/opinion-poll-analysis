@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Allow: /
+
+Sitemap: https://opinion-poll-analysis.vercel.app/sitemap.xml
